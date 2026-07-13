@@ -1,0 +1,43 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.card{
+    background:white;
+    width:500px;
+    max-width:90%;
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.answers{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+    margin-top:20px;
+}
+
+.answer{
+    padding:20px;
+    border:2px solid #f0c4d0;
+    border-radius:15px;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+.answer:hover{
+    transform:translateY(-3px);
+    border-color:#ff89ad;
+}
+
+#result{
+    display:none;
+}
